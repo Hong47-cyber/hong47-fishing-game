@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tide Ledger — the market pays by the tide</title>
+<link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+<div id="stage">
+  <header id="topbar"></header>
+  <main id="mid">
+    <section id="left">
+      <canvas id="cv" width="900" height="580"></canvas>
+      <div id="banner" aria-live="polite"></div>
+      <div id="tensionWrap"><div id="tensionLabel">LINE TENSION</div><div id="tensionBar"><div id="tensionFill"></div><div id="tensionSweet"></div></div><div id="staminaBar"><div id="staminaFill"></div></div></div>
+    </section>
+    <aside id="side"></aside>
+  </main>
+  <footer id="bottom"></footer>
+  <div id="overlay"></div>
+  <div id="toast" role="status"></div>
+</div>
+<script src="src/rng.js"></script>
+<script src="src/data.js"></script>
+<script src="src/market.js"></script>
+<script src="src/state.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/art.js"></script>
+<script src="src/render.js"></script>
+<script src="src/screens.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
